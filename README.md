@@ -1,4 +1,4 @@
-# To Build or Not to Build
+# To Build Or Not to Build
 
 A Claude Code skill that runs a guided interview to help you decide whether an idea is worth building with AI — before you spend time building it.
 

@@ -1,5 +1,5 @@
 ---
-name: worth-building
+name: to-build-or-not-to-build
 description: >-
   Guided interview that helps a user scope a problem statement and decide
   whether it's worth building something with AI. Use when the user has an idea
@@ -10,7 +10,7 @@ description: >-
   don't-build / validate-first recommendation.
 ---
 
-# Worth Building?
+# To Build Or Not to Build
 
 A guided interview that helps someone decide whether to **build something with
 AI** (a tool, agent, automation, script, or app). It does two jobs: (1) sharpen
@@ -31,6 +31,9 @@ time**, probing weak or hand-wavy answers before moving on.
 Rules of engagement:
 
 - **Ask one question per turn.** Wait for the answer. Don't batch them.
+- **Show progress.** At each question, tell the user how many questions are left
+  (e.g. "1 of 2" or "last question before I synthesize"). Keeps it from feeling
+  open-ended.
 - **Restate the idea first.** Open by reflecting their idea back in one sentence
   so you're both anchored on the same thing. Correct it if you got it wrong.
 - **Probe weak answers.** If an answer is vague ("everyone has this problem",
@@ -49,25 +52,20 @@ Rules of engagement:
 Ask these in order. The guidance after each is for your framing — don't read it
 aloud.
 
-**1. What's the problem, and who feels it?**
-Get a rough description of the pain and the *specific* person or workflow it
-hurts (you, a teammate, a type of user). Don't expect a polished problem
-statement here — that's the output, not the input. *(Scoping — Cagan Q1–Q2.)*
+**1. Tell me about the problem — who's feeling it, how often does it come up, and what do they do about it today?**
+Three things in one opening question: the pain, the frequency, and the current
+reality. Get a rough description of the problem, the specific person or workflow
+it hurts, how regularly it occurs, and what they actually do when it comes up —
+their workaround, or the tools they already use and why those fall short. Don't
+expect polish here; that's what the output is for. *(Scoping + validation —
+Cagan Q1–Q2, Zhuo, Amazon Working Backwards.)*
 > Probe if: the answer is a solution ("I want an app that…") — ask what goes
-> wrong *without* that app. Probe if the "who" is "everyone" — ask for a
-> concrete example of one person who hit this last week.
+> wrong *without* it. Probe if the "who" is "everyone" — ask for one concrete
+> person. Probe if frequency is vague ("sometimes") — ask daily, weekly, or
+> less? Probe if the workaround is vague ("we just deal with it") — ask who
+> does it and how long it takes. If they haven't looked for existing tools, ask.
 
-**2. How are you solving that problem today — and what's missing?**
-Ask them to describe their current workaround and whether anything already exists
-to address this. A tedious, manual, or cobbled-together workaround reveals pain
-more honestly than any self-reported severity score. Surfaces existing tools and
-why they fall short, without jumping into solution design. *(Validation +
-existing solutions — Zhuo, Cagan Q4, Amazon Working Backwards.)*
-> Probe if: the answer is vague ("we just deal with it") — ask who does it and
-> how long it takes. If they haven't looked for existing tools, ask them to.
-> If something exists, ask what specifically it's missing.
-
-**3. Do you have the data and access needed to build this?**
+**2. Do you have the data and access needed to build this?**
 Does the user actually have the inputs a solution would need — documents, APIs,
 databases, permissions? If the task requires data they don't control or can't
 access, it may not be buildable regardless of how real the problem is.
